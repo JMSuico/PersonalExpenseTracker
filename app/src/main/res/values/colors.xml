@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Fintech Emerald & Slate Tokens (Light) -->
+    <color name="color_primary">#059669</color>
+    <color name="color_primary_dark">#047857</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_secondary">#0D9488</color>
+    <color name="color_background">#F8FAFC</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_variant">#F1F5F9</color>
+    <color name="color_text_primary">#0F172A</color>
+    <color name="color_text_secondary">#475569</color>
+    <color name="color_border">#E2E8F0</color>
+    <color name="color_danger">#DC2626</color>
+    <color name="color_danger_soft">#FEE2E2</color>
+    <color name="color_warning">#D97706</color>
+    <color name="color_warning_soft">#FEF3C7</color>
+    <color name="color_primary_soft">#D1FAE5</color>
+
+    <!-- Category Pill Tokens -->
+    <color name="cat_food_text">#D97706</color>
+    <color name="cat_food_bg">#FEF3C7</color>
+    <color name="cat_transport_text">#2563EB</color>
+    <color name="cat_transport_bg">#DBEAFE</color>
+    <color name="cat_utilities_text">#7C3AED</color>
+    <color name="cat_utilities_bg">#EDE9FE</color>
+    <color name="cat_shopping_text">#DB2777</color>
+    <color name="cat_shopping_bg">#FCE7F3</color>
+    <color name="cat_health_text">#059669</color>
+    <color name="cat_health_bg">#D1FAE5</color>
+    <color name="cat_entertainment_text">#EA580C</color>
+    <color name="cat_entertainment_bg">#FFEDD5</color>
+    <color name="cat_education_text">#0891B2</color>
+    <color name="cat_education_bg">#CFFAFE</color>
+    <color name="cat_other_text">#475569</color>
+    <color name="cat_other_bg">#E2E8F0</color>
+</resources>

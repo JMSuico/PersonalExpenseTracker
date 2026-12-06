@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">Personal Expense Tracker</string>
+    <string name="dashboard_subtitle">Dashboard</string>
+    <string name="manage_expenses_title">Manage Expenses</string>
+    <string name="create_expense_title">Add Expense</string>
+    <string name="update_expense_title">Update Expense</string>
+    <string name="delete_expense_title">Delete Expense</string>
+    <string name="settings_title">Settings and Budget</string>
+
+    <!-- Navigation & Actions -->
+    <string name="action_add">+ Add</string>
+    <string name="action_add_expense">Add Expense</string>
+    <string name="action_manage_expenses">Manage Expenses</string>
+    <string name="action_update_expense">Update Expense</string>
+    <string name="action_delete_expense">Delete Expense</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_view_all">View All</string>
+    <string name="action_save">Save</string>
+    <string name="action_save_changes">Save Changes</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_load">Load</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_yes">Yes</string>
+    <string name="action_no">No</string>
+    <string name="action_prev">Prev</string>
+    <string name="action_next">Next</string>
+    <string name="action_close">Close</string>
+
+    <!-- Dashboard KPI & Budget -->
+    <string name="kpi_total_records_label">Total Records</string>
+    <string name="kpi_total_spent_label">Total Spent</string>
+    <string name="kpi_top_category_label">Top Category</string>
+    <string name="budget_progress_title">Monthly Budget Progress</string>
+    <string name="budget_alert_warning">Warning: Monthly spending has reached at least 80% of your budget.</string>
+    <string name="budget_alert_exceeded">Alert: Monthly spending has exceeded your configured budget.</string>
+    <string name="recent_expenses_title">Recent Expenses</string>
+    <string name="quick_actions_title">Expense Operations</string>
+    <string name="no_expenses_yet">No expenses recorded yet.</string>
+    <string name="no_matching_expenses">No matching expenses found.</string>
+    <string name="welcome_back_format">Welcome back, %1$s</string>
+    <string name="monthly_budget_format">Monthly Budget: %1$s</string>
+    <string name="categories_count_single">1 category</string>
+    <string name="categories_count_plural">%1$d categories</string>
+    <string name="budget_used_format">%1$d%% of budget used</string>
+    <string name="budget_spent_detail_format">%1$s spent of %2$s</string>
+    <string name="kpi_total_format">Total: %1$d</string>
+    <string name="kpi_filtered_format">Filtered: %1$s</string>
+    <string name="kpi_essential_format">Essential: %1$d</string>
+    <string name="pagination_zero_results">0 results</string>
+    <string name="pagination_page_format">Page %1$d of %2$d \u2022 %3$d-%4$d of %5$d</string>
+    <string name="select_expense_hint">Select an expense...</string>
+    <string name="notes_value_format">Notes: %1$s</string>
+    <string name="notes_none">Notes: None</string>
+    <string name="error_display_name_required">Display name is required.</string>
+    <string name="error_monthly_budget_positive">Monthly budget must be greater than zero.</string>
+
+    <!-- Form Labels & Hints -->
+    <string name="label_expense_id">Expense ID</string>
+    <string name="label_expense_name">Expense Name</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_category">Category</string>
+    <string name="label_expense_date">Expense Date</string>
+    <string name="label_notes">Notes (Optional)</string>
+    <string name="label_essential">Mark as Essential Expense</string>
+    <string name="label_select_expense">Select Saved Expense</string>
+    <string name="hint_expense_name">e.g. Grocery Run, Electric Bill</string>
+    <string name="hint_amount">e.g. 250.00</string>
+    <string name="hint_expense_date">YYYY-MM-DD</string>
+    <string name="hint_notes">Optional details or merchant</string>
+    <string name="hint_expense_id">Enter Expense ID</string>
+    <string name="hint_search">Search by name, category, or ID</string>
+
+    <!-- View Mode & Sort Controls -->
+    <string name="view_mode_card">Card View</string>
+    <string name="view_mode_table">Table View</string>
+    <string name="sort_asc">Asc</string>
+    <string name="sort_desc">Desc</string>
+    <string name="table_col_id">ID</string>
+    <string name="table_col_name">Name</string>
+    <string name="table_col_category">Category</string>
+    <string name="table_col_amount">Amount</string>
+    <string name="table_col_actions">Actions</string>
+    <string name="essential_badge">Essential</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_add_title">Add New Expense</string>
+    <string name="dialog_edit_title">Edit Expense</string>
+    <string name="dialog_id_auto">ID: Auto</string>
+    <string name="dialog_delete_title">Remove Expense?</string>
+    <string name="dialog_delete_prompt">Do you want to remove it?</string>
+    <string name="dialog_kpi_title">Spending Breakdown by Category</string>
+
+    <!-- Settings -->
+    <string name="pref_section_profile">Profile and Budget</string>
+    <string name="pref_section_display">Display and Defaults</string>
+    <string name="label_username">Display Name</string>
+    <string name="label_monthly_budget">Monthly Budget</string>
+    <string name="label_currency">Currency Symbol</string>
+    <string name="label_default_page_size">Default Rows Per Page</string>
+    <string name="label_default_view_mode">Default List View Mode</string>
+    <string name="label_dark_mode">Dark Mode</string>
+    <string name="label_budget_alert">Enable Budget Alert Banner</string>
+    <string name="action_save_settings">Save Settings</string>
+
+    <!-- Feedback & Validation -->
+    <string name="msg_expense_saved">Expense saved.</string>
+    <string name="msg_expense_updated">Expense updated.</string>
+    <string name="msg_expense_deleted">Expense deleted.</string>
+    <string name="msg_settings_saved">Settings saved.</string>
+    <string name="msg_expense_not_found">Expense record not found.</string>
+    <string name="msg_select_or_enter_id">Enter or select a valid Expense ID.</string>
+    <string name="msg_draft_restored">Unsaved draft restored.</string>
+
+    <!-- UI Enhancement Labels -->
+    <string name="hero_eyebrow_label">PERSONAL EXPENSE TRACKER</string>
+    <string name="kpi_tap_hint">Tap any summary card to view category breakdown</string>
+    <string name="step_find_expense">Step 1: Find Expense</string>
+    <string name="step_edit_details">Step 2: Modify Details</string>
+    <string name="step_preview_delete">Step 2: Preview Before Removing</string>
+    <string name="create_form_subtitle">Record a new expense into local SQLite storage</string>
+</resources>
